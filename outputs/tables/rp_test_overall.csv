@@ -1,0 +1,3 @@
+basis,predicted,actual,actual_to_predicted
+Capped losses (risk premium excl. large-loss load),14932233.862860085,14451674.22,0.9678172973130733
+All losses (risk premium incl. large-loss load),19304850.020741805,14866045.34,0.7700679012801136

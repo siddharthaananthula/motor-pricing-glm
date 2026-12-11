@@ -1,0 +1,32 @@
+# Private brief (not part of the project)
+BRIEF.md
+Breif.md.md
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# renv: keep renv.lock, activate.R and settings; ignore the library
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Data: downloaded by script, not committed (licence decision in Phase 1)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model objects
+*.rds
+*.model
+
+# Run logs
+outputs/logs/
+outputs/*.txt

@@ -1,0 +1,40 @@
+item,value
+Raw policies,678013
+Raw severity rows,26639
+Duplicate policy IDs,0
+Missing values (policy file),0
+Missing values (severity file),0
+Raw total exposure (years),358499.4
+Policies with exposure > 1 year,1224
+Raw claim count (ClaimNb),36102
+Raw total claim amount,60697931
+Severity rows with no matching policy (dropped),195
+Claim amount in those rows (dropped),788714
+Policies with ClaimNb > 0 but no claim amount,9116
+Claims with no claim amount (removed from count),9657
+Policies where ClaimNb differs from amount rows (amount rows used),1
+Policies with more than 4 claims (capped to 4),8
+Claim rows removed by claim count cap,39
+Large-loss threshold per claim,1e+05
+Claims above threshold,41
+Share of claims above threshold (%),0.155
+Total loss before cap,59866009
+Total loss removed by cap,10607020
+Share of loss removed by cap (%),17.72
+Large-loss load factor (total / capped),1.2153
+Exposure removed by 1-year cap (years),139.3
+Modelling policies,678013
+Modelling exposure (years),358360.1
+Modelling claim count,26405
+Modelling claim frequency (per year),0.07368
+Mean capped severity,1865.5
+test: policies,203786
+test: exposure,107806.9
+test: claims,7895
+test: frequency,0.07323
+test: mean capped severity,1830.5
+train: policies,474227
+train: exposure,250553.2
+train: claims,18510
+train: frequency,0.07388
+train: mean capped severity,1880.5

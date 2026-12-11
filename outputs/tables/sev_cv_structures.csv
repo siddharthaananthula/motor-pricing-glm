@@ -1,0 +1,4 @@
+structure,parameters,cv_gamma_deviance,vs_flat_pct
+Flat (no factors),1,24401.865897588246,0
+"Driver age, 8 bands",8,24215.518291643606,0.7636612983888957
+"Driver age, 3 bands (18-20, 21-70, 71+)",3,24248.582570855266,0.6281623191287666
